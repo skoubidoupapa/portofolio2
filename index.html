@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Artiste Nature</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Uncial+Antiqua&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Artiste</div>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#a-propos" class="nav-link">À propos</a></li>
+                <li><a href="oeuvre-ultime.html" class="nav-link">L'œuvre ultime</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Bienvenue dans mon univers</h1>
+            <p class="hero-subtitle">Artiste passionné, créateur d'œuvres uniques</p>
+            <a href="#portfolio" class="btn-primary">Découvrir mes œuvres</a>
+        </div>
+        <div class="hero-image">
+            <div class="image-placeholder"></div>
+        </div>
+    </section>
+
+    <!-- Section Portfolio -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Mon Portfolio</h2>
+            <p class="section-subtitle">Une sélection de mes créations</p>
+            
+            <div class="filter-scroll-container">
+                <div class="filter-scroll-wrapper">
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">Tous</button>
+                        <button class="filter-btn" data-filter="paysage">Paysage</button>
+                        <button class="filter-btn" data-filter="modele-vivant">Modèle Vivant</button>
+                        <button class="filter-btn" data-filter="croquis">Croquis</button>
+                        <button class="filter-btn" data-filter="3d">3D</button>
+                        <button class="filter-btn" data-filter="animation">Animation</button>
+                    </div>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">Tous</button>
+                        <button class="filter-btn" data-filter="paysage">Paysage</button>
+                        <button class="filter-btn" data-filter="modele-vivant">Modèle Vivant</button>
+                        <button class="filter-btn" data-filter="croquis">Croquis</button>
+                        <button class="filter-btn" data-filter="3d">3D</button>
+                        <button class="filter-btn" data-filter="animation">Animation</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="paysage">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Œuvre 1</h3>
+                        <p>Paysage</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="modele-vivant">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Œuvre 2</h3>
+                        <p>Modèle Vivant</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="croquis">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Œuvre 3</h3>
+                        <p>Croquis</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="3d">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Œuvre 4</h3>
+                        <p>3D</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="animation">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Œuvre 5</h3>
+                        <p>Animation</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="paysage">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Œuvre 6</h3>
+                        <p>Paysage</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="modele-vivant">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Œuvre 7</h3>
+                        <p>Modèle Vivant</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="croquis">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Œuvre 8</h3>
+                        <p>Croquis</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="3d">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Œuvre 9</h3>
+                        <p>3D</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="animation">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Œuvre 10</h3>
+                        <p>Animation</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="paysage">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Œuvre 11</h3>
+                        <p>Paysage</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="modele-vivant">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Œuvre 12</h3>
+                        <p>Modèle Vivant</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="a-propos" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder"></div>
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">À propos de moi</h2>
+                    <p>
+                        Passionné par l'art depuis mon plus jeune âge, j'ai développé mon style unique 
+                        à travers différentes techniques et médiums. Mon travail explore les émotions, 
+                        les couleurs et les formes pour créer des œuvres qui résonnent avec le spectateur.
+                    </p>
+                    <p>
+                        Chaque création est une nouvelle aventure, une exploration de nouveaux horizons 
+                        artistiques. Je m'inspire de la beauté qui nous entoure, des émotions humaines 
+                        et de l'harmonie entre la forme et le fond.
+                    </p>
+                    <div class="skills">
+                        <h3>Techniques</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">Peinture à l'huile</span>
+                            <span class="skill-tag">Aquarelle</span>
+                            <span class="skill-tag">Dessin au crayon</span>
+                            <span class="skill-tag">Sculpture</span>
+                            <span class="skill-tag">Art digital</span>
+                            <span class="skill-tag">Mixte</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contactez-moi</h2>
+            <p class="section-subtitle">N'hésitez pas à me contacter pour toute question ou collaboration</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p>artiste@example.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Téléphone</h3>
+                        <p>+33 1 23 45 67 89</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Réseaux sociaux</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Instagram</a>
+                            <a href="https://www.facebook.com/jjb91820/?locale=fr_FR" class="social-link" target="_blank" rel="noopener noreferrer">Facebook</a>
+                            <a href="#" class="social-link">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Votre email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Votre message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Remerciement -->
+    <section id="remerciement" class="remerciement">
+        <div class="container">
+            <h2 class="section-title">Remerciements</h2>
+            <p class="section-subtitle">À celui qui a donné vie à cette création</p>
+            
+            <div class="remerciement-content">
+                <div class="remerciement-frame">
+                    <div class="frame-border">
+                        <div class="frame-image">
+                            <img src="a.png" alt="Remerciement au développeur" class="dev-image">
+                        </div>
+                    </div>
+                </div>
+                <div class="remerciement-text">
+                    <h3>Au Développeur</h3>
+                    <p>
+                        Mes remerciements les plus sincères à celui qui a créé cette œuvre numérique. 
+                        Votre art du développement a donné vie à ma vision, transformant mes idées 
+                        en réalité virtuelle.
+                    </p>
+                    <p>
+                        Votre travail a permis de créer un espace qui guide les visiteurs 
+                        à travers mon univers artistique. Chaque ligne de code est une note 
+                        dans cette symphonie digitale.
+                    </p>
+                    <p class="signature">— Avec gratitude éternelle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Portfolio Artiste. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
